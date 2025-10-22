@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EurOrbit - European Weather Forecast</title>
+  <link rel="stylesheet" href="css/master.css" />
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="hero-section">
+    <div class="overlay">
+      <h1 class="title">EurOrbit</h1>
+      <h2 class="subtitle">European Weather Forecast</h2>
+      <p class="powered">Powered by <a href="https://www.7timer.info" target="_blank">7Timer!</a></p>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <div class="container">
+    <div class="search-box">
+      <select id="citySelect">
+        <option value="">-- Select a City --</option>
+      </select>
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="weatherContainer" class="weather-container hidden">
+      <h3 class="forecast-title">7-Day Forecast</h3>
+      <div id="forecastCards" class="forecast-cards"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 EurOrbit | Data by <a href="https://www.7timer.info" target="_blank">7Timer!</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
